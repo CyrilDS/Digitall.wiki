@@ -1,1 +1,0 @@
-![New Wireframe 1](https://user-images.githubusercontent.com/42948882/60607158-0b91e000-9dbd-11e9-987e-088f99287bb5.png)
